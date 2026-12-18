@@ -1,39 +1,39 @@
 {
-  "updated_at": "2026-12-17T07:03:16.493047+00:00",
+  "updated_at": "2026-12-18T06:26:07.401078+00:00",
   "note": "Headlines only; not AI-verified or independently fact-checked.",
   "sectors": [
     {
       "sector": "Indian economy & government policy",
       "articles": [
         {
-          "title": "RBI releases draft guidelines on tighter liquidity norms for banks - bfsi.economictimes.indiatimes.com",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTzN1a0dySTZ5SFBoUFBmSUNYSkFtN2hSTWYxcTAwWHNqc1ViNEFIOVJndncwZE9aMkVnXzZ3bFNiUEdjd2E5NGl5TFlDNzZuQkJ1NGdmVFpIM0ljbnNvb3lUa0Zubk1FVHBWMVNYUUZVZGZ2ZmYxc1g4aHV5UExkMDVIYUJ0dWdQaGg5aXktSmxEQmJPN2JLeHh6OTBrMzZpeFpMU1NhNE9BdV9Ja0daYVhYang3cGpsaWRoamFhV2bSAcYBQVVfeXFMTngyeW1KNk82TVVPQTdScEdzTkNEclduUktoSXFwMzI0VzdxVG5faVFxNVZXdHFhV19vVkpnYzY3eTdVUlp3RG9GQVNzb3VrSmFrN3hLbkttSnJmUVZEM1B3a0dJWGJ1OEtuLW5oSlNmRk1KY0ZVMmR0R1JSemtNNHdFbTlYTk9jVTR1c3l5RlMwSkx0WGsyUm1SVGN5Mm1rdGRyYURXNzBnazljSjF1Z1RIa1B6aEVMSmRQZW1ScmR2Q1B1eDBR?oc=5",
+          "title": "Indian economy likely to grow at 7.2 pc in FY28: Report - bfsi.economictimes.indiatimes.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSmVwRFJsYlA0bVZBdDlRMk5makh1cllBZmFuUWlEYllDeExNdjRSSWVWcTZTMEhVU0lJT1FVZmhrZjY1TnpBeXZpaFkwUkJHamZ4b0VUVFhkdUpJcDAtZUVMSjJjdldZT3BELTlfTnhrZXZnZ0tNbUdZYWZYdnkwU0RKY19GejQ4cWJ3MEhVQnFjNDRMWmZLQmhkd1RwNkpXdjNnVVAweWNILVdTTVZsZmJ2Z1dqUdIBuwFBVV95cUxQQ2FLUlh5N2JvYXNvaGZRbVZfTThvYWR3S1JmamtDb3hqQTNiUUM1b2NjN3ZRQTlYb3VhVUtBcWNiN1BMVXN4SVlnMjJJNk5ob0xpUUNjX2lKeFhiS21nZUJsb205aDZxX1h5YVlSNmRRUElPME92OGtIWDQ5ZzQzT2FDeU5pMW1pNWt4Wi1JNWdsYlEtT182MU1QUGRoN2pvc0R6SERuWTRBZXEwZ0tLSVR4RnNQYWRvNHdZ?oc=5",
           "source": "bfsi.economictimes.indiatimes.com",
-          "published": "Wed, 16 Dec 2026 19:50:30 GMT"
+          "published": "Fri, 18 Dec 2026 02:39:26 GMT"
         },
         {
-          "title": "Govt buys back ₹1.25 lakh cr of G-sec maturing in FY28 from RBI - CNBC TV18",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRlZyN19XanB3R0lyNURiS2RkTVRIOHFZdDJQZVc4MVZzTkJ1cngtRFhIcjdEOGZxZEtGZkJOV0E4WGVZbDhNTFNQcnJmV2dDeUZLZ19rMkdUUVRrbS04d296SFB6Qzg3SEh0QWJ1OG52UWtXVE5rNjNPYmdqQmF2bnpmRmhITXJYNUhIemF3aTBlSTBtWU40RjhYUGoyZGhpNHZyNkhQMEh1SFlEYUY3Z9IBtgFBVV95cUxQNG91Um9tYTZmb2dna3pReUhpZTMzTTBYRktQSVNUd05QWFgydFYyT28wWVlualJoN3dVSWN6bEt3MlE5ZkdqVC1tU1ZuRUtpMEVkYnZsNnhMNHkwSFRJZmlhbnpUdkE5SWp6ckhzcU45a1N3WnZRdTNoTUpGLThJY2MzX3FGRVREV2R0NE9fWXMxa1U4QWZZaVJOQUt6V3gweXN1OFFiWjAxYlBERVRvOFlqZjJjZw?oc=5",
-          "source": "CNBC TV18",
-          "published": "Wed, 16 Dec 2026 16:37:35 GMT"
-        },
-        {
-          "title": "Sanjay Malhotra: The RBI governor rewriting India's monetary and regulatory playbook - The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWkdfRGR5cVFpNWFOV1NYTUFqTHhnRWgzQ1NWaURtRm0xUWJJYXZOcm9vcHdTQW81TnQ1WmxMazBDcjY3QXA1S3pWeEtFSkhEM0NHd0tMQUtIWkZsVUlQaE54QnBwZWh6TGdLRkJEVXJHdlEzQ1RHeVpRc0g4RlhhZ2VQaHVCY2RRaV9BRk0zeHRWTzVrQjZBOUlLOVBzX3VENldMYlhJSkhUMmpNRUxwaWRtMFhSRExfelNPQ25kZjdCem5idTF1RktyTi1ZeWlTTTZhQzlkX0RNSU5pX05MZTl1clhGT0NlbTdRX0ZXTVBHX2V2cUdiUFJ6Z1dmQdIBgwJBVV95cUxNMlVRbUt6RWNUZmtzWVlBMnhZSFZyUzlBVEhfeXdveEdLX3d0VENlM0hhQTNnajRXRXVQUFdLbXV5bWctbGJZcXV4dzQtUFpoRDBfcThyTDc5ZjlPNkdrVlk3RDhZMVppc1NuQlBEdjdkY1NWTEFINEd2ZHJwa090b3lvejRRT1dzUFNld1VoSGp6ei1sVmhiQW5iaHhuNlFMUFpiVUdoM05USm5FS2hyc1B1Qi1tbFRmblF0bUtZRzhRMC1nTVpqdktkSHZoam1xa2xZOGZFTjQwWWtLcmlnbHk5aHZRYjNXMkx3d2dvTG9qYkNwNjl1LWJNekhVRWZJenVv?oc=5",
+          "title": "India bonds sink further on oil spike, supply glut - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQUndyTXpHVEM2QTUzMFg0RV9POW10bThDZC1PclM4T1RVa2pFRDhUOG4tcWlSR2pWOXc0TUoxcmxyYUl2NmZBeUZtWE5KcWI4QTcxTE9NQ3l5a0swUzZ6bDZEVFE0VEpaOGFtS0ZEc1BKNTJmT25leF96NnAwMUIxd0YzdXdjMXdtZS1JUHFva2pIRVlrdFEzTTZ5S1owVHZHMWpUcFlkTWRrUHFSbDhXNFFSSFFJX3hjcWt0ZERYR0hLVFlYVkxVNzZYSzRqb2s3ZXFjcHZxVjdhRWtEZ0VqZ08wZ1lQdHM4aVpwVU01dEdraUd0dVYyUHczODRBV2stbVRqUEMteERXMG1uRzZrU0dBTXd2d9IBvgFBVV95cUxNQm15QUlyallVZEc5M3AzVHAwdXhsVWlkc011amRVdHNzcEpYRjNoTE5hUDhGSTFLeTJuRm5wRXBpb3dhajNHQkdULVE3ZUMwU2hvVXhNaFZTN09FYTZPeXRkM016eFo2TXl5Z0UzMGJGYkRfQ1hqXzJ6cnVNVWxSTDhYYUkwSmQxekNhSkJNWUNReDU3MU9aa3BhVHZZWTlVODRRc3FubTZWUldmZzJsb3ctUEwtNkNaWGl6RGl3?oc=5",
           "source": "The Economic Times",
-          "published": "Tue, 15 Dec 2026 18:47:06 GMT"
+          "published": "Fri, 18 Dec 2026 06:12:28 GMT"
         },
         {
-          "title": "Is Crypto Legal in India? 2027 Legal Status, Rules & Regulations, RBI & More - NDTV Profit",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUVUzWmRIWXJyTU94cFJlY0JiSjByYTJKSm9oRXJWdzFSMDZnWHFaYjc4akhhX1VfeDNCMi1YVmcwUmtNMjlUZms0cFFJOUtHcy1jeXZhbFhNZHFqd2VHOHFtXy02eURhbkttS3MxcjRWdm4wZDB3LUljYnpMeDVSaXlzeHhpY055SFFiS18wcF9SNnlqZU5BTUgxSUQzSUtWQlpJWFJqLTV1MHVDU013QlV5VdIBuwFBVV95cUxNUGxEQ3VQOXJ3Wnl6RldQOXVkRTZsZ2g2TWhVaUt3eTdUaUhnNnB2MHFWd1RKbWh3XzhzNXVQd2VlZzBaTnlDNHlGTXBwendRSWVKbi1yTFJ1UHF4Y3JYYVBoajZLbFVqSjM2TDhfdnRud1V5R2t5RVNISXVaeUdLSnRfRzlvX2Iyc3JQSWVHR19VcjZYVnBLS2JKOUJ3NWpOSVI3alhqMVQ3ajFuNDRDU0dram1MTjVTM2JZ?oc=5",
-          "source": "NDTV Profit",
-          "published": "Tue, 15 Dec 2026 09:28:56 GMT"
+          "title": "Govt unveils climate financing rules with two-tier classification - Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObWJNN2ZPaEdoWFFpazhoa081RG5OQmx1OTJaZ2diWG9LeGQtNkpFbHBKMl9PZVVaaGZlY1NtX2RVZ1RkR2pZWnNpbDhrZHduOU1jNkkyRjRoc2RDSlVxZDF0Z3BUazdRbXBncmw4V0ZKQVdtMXFqMlNxcnM1MzRnMVQtRzR6b1RXQlFxTzBBb3g5c2ZSenJlNU02V192bVBxczdsNmdJdmQ0SDNPYktVY1FaN04tM1Z1U1pRbVlxT0tEcDI5dTlTYmZ2YU5xaWZ1S1N4TmJEN0rSAd4BQVVfeXFMUHZLR2lPNFFpUDV1YXp2NjJwelBPQk9iVXR1UkJuQ25IVG1hTEt2U3IyeDRDWHJLd2pmYkVTcDRrNUQtYVE2ejU2UExEZVFTdlphYVg2MWRJdDBTbUw2QkYzOHpfRnd3ZzFJODM4SFFnUXM2VmJtZnQtSGtHcjNEY25VZWpWQWhROHlnMUJ0dWVGZDdzdmhNVEFBREVlMExGcHdzclE0dkdwN01aMVNwUFVGMGljWmxsaWstY3AyTnk3S2dKM25KUmM3cW1rZ2xRY3JUSzNnQy1tZERLR2ln?oc=5",
+          "source": "Business Standard",
+          "published": "Thu, 17 Dec 2026 15:49:02 GMT"
         },
         {
-          "title": "CPI Inflation Above RBI's 6% Limit: Will MPC Hike Repo Rate Again Or Pause In February? - News18",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLXZlZHdlLUk1M2NpbnY1cFBVMW5SVE5EeGFIZjBHa20wTkJtcTV5b1dMVjB5NjhselZtemZBMjlxbnVhYUg0TFh5VnhXTjVkUmo0cENkWFpjYjFUbEtEbGlzSXBOWmh5R3cxTEFXbTV0bGlkMDBVTDNyM2xqU2xqN2NFb3dBR3ZVNWNvV3pSdDdpbFYxVElTNVJtNUdVdHZVRm01OU84TVdtZmpBQUNicTFOQ1ROSTlwUHhXSU5jdGVHTE1lN25aRkQ3YTRqOGZQQkV30gHYAUFVX3lxTFAtd01Sb29lX21aNXNRRnNPaW1YTzhKOVNiUlpPRHVTMWt0LURlc2ZmUE9neGRNc0FxUUV5T1FnblI0cXo5ZFNhSjBYVURnNzg3Y1JGalR1blZMQm93ZVZ1ejBfM0JlcWlRX1RKUDVfYTVEVXJBU0h1cHB3cHZEcWxrOVpTZmFkYjlwX24tQVZlZXE2engtSHNBWGF1eENidmdoMWhacmVzaFdzZUlqUzFrUTMyOFZGWlR4aEpiZDkwcEJENDRrV3l2NWdTWWtzTGxqMHpvQzNEVg?oc=5",
-          "source": "News18",
-          "published": "Wed, 16 Dec 2026 06:29:17 GMT"
+          "title": "India Inc in 2026: Changes that matter to the CFOs - cfo.economictimes.indiatimes.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZk1tM3dCMF9XcXBFTnVqdndUX0Y3UmlHQWR3dTAyOFVyRkxtdHpxVWdwem5ERVVLODZ1d1lfRS1wTWJPUmlHVnoxdW1KOHZKUVphMG9HcW5xYnF5Y210bUFpNE9lQkxhS0ZtYUZxS1NyX3d6NERvck0weVlqMnRnLVNTUG5laUdlc0VFSVNMenJQMEl1NGNUV3pxeUFETXIwN2FQSkZYdGJyeEk1cUltbldUbUlCS2dDbFlGNFNRMFVDcGvSAcgBQVVfeXFMT1dIUnd4c3FjYWtRX3NhQmFkbllTTUxVMGFueWR5M2VDZGppaDRVM3pKWFhVYVZIQi1ZWV9qR1U0WlRYR0NGd0c1NHFXY0RGeEY4d1Zhb1BpWDR4TFdBUXVoZjRoNzVKa2xPck04RmlFS0M5bk9NM1pETzBYQ3J3WERUQnhSSUNrQUl4MnJvS0JrN3ZkVUpaMkdlQ3NTbzdKdHRISFg3b3BZcTdGaTBiOEVqMWUyYXB5MGlDMTNfX1F1NUY3V1E2TEw?oc=5",
+          "source": "cfo.economictimes.indiatimes.com",
+          "published": "Fri, 18 Dec 2026 04:34:58 GMT"
+        },
+        {
+          "title": "Bank Holiday: Are Banks Open Or Closed On December 18, 2026? Check State-Wise RBI Holiday List - Jagran Josh",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNT21fLXNOdnhza3NmVS1YU0FvY0FxMV9WanRoc29YX2dVTjdJck54azlBWTdZdFJWaXpYcUEteHVHQjBBR1ViSFFJQlI5RV9DNHE1RG5PUUZjOTdXbW40bVZvdTQ1WWt0aGxRM3BsNGRTYlNMSWNHVy02NFo1ekI4RXhWMEVIQnROMFlkVEVSQzdHOWdJTkxMMDZUM3lMWUJjMWZtZmszV0s0Z2lGMVNqVENmaFh1anRkTGhzM1BYaktQXzE3dUhZWnJTQWJiOG9VaVZsNXduZFR4dWd4SUNPZk43UTJkS1JEVlQ4SkJwMExsd9IB8gFBVV95cUxNT21fLXNOdnhza3NmVS1YU0FvY0FxMV9WanRoc29YX2dVTjdJck54azlBWTdZdFJWaXpYcUEteHVHQjBBR1ViSFFJQlI5RV9DNHE1RG5PUUZjOTdXbW40bVZvdTQ1WWt0aGxRM3BsNGRTYlNMSWNHVy02NFo1ekI4RXhWMEVIQnROMFlkVEVSQzdHOWdJTkxMMDZUM3lMWUJjMWZtZmszV0s0Z2lGMVNqVENmaFh1anRkTGhzM1BYaktQXzE3dUhZWnJTQWJiOG9VaVZsNXduZFR4dWd4SUNPZk43UTJkS1JEVlQ4SkJwMExsdw?oc=5",
+          "source": "Jagran Josh",
+          "published": "Thu, 17 Dec 2026 15:27:09 GMT"
         }
       ]
     },
@@ -41,34 +41,34 @@
       "sector": "Global economy & geopolitics",
       "articles": [
         {
+          "title": "Global economy 2027: five macroeconomic themes to watch - ODI: Think change",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZnpTYWMtQzBSY1RXbTV6YktqLXZPdVo5Vjc2MUlHbUg1U2xkSER1Umw3MVlPRk51ZFUtbDZzWVlzOE5vWFhTbm12bzkySW1uRzRfTUhJZDZTdHRnTTg1dFVDcURaVEdHeEVUa2dTNDNtdUlIRlVTMGVydmtlT2Q0SHR0Tmdual9BVUdr?oc=5",
+          "source": "ODI: Think change",
+          "published": "Thu, 17 Dec 2026 12:49:59 GMT"
+        },
+        {
+          "title": "More connected, more divided: Rethinking global economic governance - Brookings",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU25GV0wtS29Qc3ZOOU14MUFWSXE2OTRoLTk3a0F2X29OSnR5aXVvQ3lDazdWMFMtRnUtR3YxR0JaWW9ta1h1Rjh4SVFVOFR3cmx2MVdsdGs4THFkNzhBSm1DM1czZzRZdUVaa2FuQVNXMFIzRktNalEtZUsweGNkOGRUWU5ERS1sUExtRU1TbVR4VlBJanB6UWt2VWN4TW9ZYXpB?oc=5",
+          "source": "Brookings",
+          "published": "Thu, 17 Dec 2026 19:34:07 GMT"
+        },
+        {
           "title": "The New Corporate Diplomacy: How Companies Can Shape the Geopolitics of Trade and Investment - World Economic Forum",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOEw0c1A5ajlBZm1zQnFJTF9SS1pjOW9Sb1RFTjI4SmlYRkMzQWxld0RkRGFobW5DWkFBVmcyejhKRUlVdk1ma0p0cDlaMHcwRUhVNXdPaThxV3VZWjJ1Qy1CUFlJS1I5ZVpHNElCU0k5aUU3MTRVNkdlZlM2X2tmNzM3Q19KYmUwc3BTbDUyRTNiVEMwblI3X1dCTGxyNGpRT1B0U3lHb1hBMFVkZEZEUm41YVc0WXd2ZjBfSHBUQi1ZRm8?oc=5",
           "source": "World Economic Forum",
           "published": "Wed, 16 Dec 2026 09:56:26 GMT"
         },
         {
-          "title": "Free trade, served with a dash of geopolitics | India News - Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb2xhTHFhMXFqMEluMWlpeDlLT3ZXdV9wUWlncmdzR0xHM0tyajJXeWNYUUwxZ05Ga21YQlhGaE1obnJ5Q0VEUVpwWVFGNm9FRFZuV3hsMFE5SXg5Mzg3YVN3U1NZZ3FSc0VJbkpnT2ZuSmk5TkdOaDE0VXRUaU4tTkxGWnRvUXplY21FcTBhWmlOVHExOER3UlByZGpWemFGaFVkQUc1UEdJNHPSAbABQVVfeXFMTVc3a21iWGxTRkNBX2dScktUNFgwWGVWd2d5bldvNU1tTGtVR1h0TU9CNmJ3YkxiSXpqVGlQb2h6SUVITmJrLVhpMlVWNks4Z0pZSHpGR3hDWURyUDRrT0k3T1JCRTQ3d1BQOHRTc0JwZGRYV1Q5MXdmOEcxRzd5R0hOTnJsNENqLVRMMktubVZpSExzdk8zR1dQQXIwTDd2cV9vdFVfc3FtWnBzVkNiRXk?oc=5",
-          "source": "Hindustan Times",
-          "published": "Thu, 17 Dec 2026 02:21:40 GMT"
+          "title": "India’s Trade Diplomacy 2021–2026: How India turned trade policy into a geopolitical weapon - Organiser",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdkdSNXlEN1VIUGdSRTVRalYzdkZMam4yVk05Q0N6QWlhSTB6LW1FRlJRRGM2RTBNd1JkRDRtNVF0U01nTUNvaXhkbTVMZDJRV3pQZFgxQlMyR2xPS1ZVRHJQTFNfbVJxUHQ0d3lTdFBJQXIzRUViZEI4SzJZRjYwS05XTVlIa25lZUhPdVBPcGxRZy1Ha3p1anlFSjZPUjdCelN1V2V0RkV0Y244MkpEQk1PODZoZG0tZnhZUE5OMG9Rc2FDY1dwRmhET0h6SUtVakHSAdcBQVVfeXFMTjFYSHZPQWctSXM0Z1BPMU9qZndtTjZSbjB6akdhMk5vZVhPTE93dDl0U1Y2QVNOTTNuanRXSWZTdUtyRUZ0NTVudjF5YnU2UUZaWUxOVnRmWHRqc0pnTHFXREo0c0lDRW9LM3ZOZHJhZXhCYUtWbG9zTUFxZVh2bi11UXdlMHpfVEE2Y0tGZjZvNzRzV0xNdDlMTmZuUTR1MFRxanpWY3NEUzl5b2NMa2ZTTm4wQ3FIVVI1QTVMcFFWbXotd2JMM2ZrLWlBaUxPQ2R3SHBFX0U?oc=5",
+          "source": "Organiser",
+          "published": "Thu, 17 Dec 2026 12:33:45 GMT"
         },
         {
-          "title": "\"Not transactional\": European Parliament member Mika Aaltola on \"win-win\" India-EU FTA - ANI News",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaXZJdG5ORTlwdEdEV2huUFA1S1hsaHNkbDY3Z0cwN25xQmVCbXhHUUVPdmdzYjhndV9XVkYwUWU0aTlleHJlN2M0Wmh6VjZ2eFRUc29FNnhfTVV6UVhVZ0ExczBhQjFDalZfQVgxT1hhaTMyUVVhcDdhLTEzc3lNMVdyMWRTcFJWOTZwVWE5N3NJa0dlZ29KZmV4aEp1eEJPMlk2MF9pd3N4MF9Vc0pQV1p1bHA3WXVkUzhRNFczbzhjTjBrcmhnQ2FpNDNabVZOc0Vn?oc=5",
-          "source": "ANI News",
-          "published": "Thu, 17 Dec 2026 02:13:00 GMT"
-        },
-        {
-          "title": "Automotive & Mobility: Global overview - Lexology",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX0stT2xnUmxSbVBUdUJkQWgwVU9aOFJoZnVMOVl5VVdIN0stRlhqN2Zzak8tNl9LcFEtSmpFMTNsbmZwMmZPNG5xVXRVME44LU8wNVpRdlBJNklqQjNKX1pWNk16QjZ0X0QzcFhyTWR0cUtKZHVFQllqVEo1U3o5VFV1NUJ6ZERvbXZF?oc=5",
-          "source": "Lexology",
-          "published": "Thu, 17 Dec 2026 06:22:17 GMT"
-        },
-        {
-          "title": "Davos 2027: 8 trade issues to know about - World Economic Forum",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRHdvempkR2daN0hYRGx6ZFB3MGkxNXNIcTdpSDlfbkNVeDBqVnZOSkpwX2FTZ21oRVEtMXg2c3NLYnlkVkdqNVp0RlRiMG1WR2w2UldUT0FNVHVseUVEdG4tZmRWUjBoblZORl8tNHJLdVFNc1NRbVVtWTlZSmJwT1NMNGRlSHhNNVJ1dmgtYVd3cVJwV3k4?oc=5",
-          "source": "World Economic Forum",
-          "published": "Wed, 16 Dec 2026 15:32:16 GMT"
+          "title": "Video. MEP hails EU-India trade deal as 'an important geopolitical moment' - Euronews.com",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLWoxQXJBNS1MWi1ncU9lMTB4bF8xZDRUQkxBTksyRTRYU3dVdk9DeGZBd0lYeFFVOFd4akRncndEbTJYQ3lxN081VGRHSy1Xc0JPaUFNeFlFOUpFNEJOYnZJWDQxNmlaOXFjbnhLM2NyRG1SRVIzU18wMEtMb0JTamlUeEh2T3o5aEs4eHFzaGdsMy1ZVUxDNm0zVVRFMEVDMFNBOEJha2ZOYjg?oc=5",
+          "source": "Euronews.com",
+          "published": "Thu, 17 Dec 2026 09:56:23 GMT"
         }
       ]
     },
@@ -76,34 +76,34 @@
       "sector": "Artificial intelligence & technology",
       "articles": [
         {
+          "title": "India becomes world’s largest AI talent hub - Qazinform",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMkRrZVllZHIyVWtvek11bEhRVUY4VmJGbzVWNmxYVnJEZ2t2MFg3SUpYUGdWRzE1VEFwX3JhOU9ES2t1emN6dzJGRlljTk9rcUhXSHRKdDQ2RXhDMkZNVl9RZzNXQlR5VE0xTk1qc2Y0QWl0SlpOUTdUdEl4dzZfUXJ30gGCAUFVX3lxTE92SXdfaXVVdG41VXI1LXVkN05jNUNQTlhUOXpkQzRpVFAzX2EtdS14alpiTjA3cGhjN01STkxvOUlIS0pZTVJ3Q3dDRzM4TVkzT0k0bENJRWtUMFNjZzNTVjRWRXQ3SWNzdklJbG44aVM0UkRzZVM4dDAtR3lzZ0pWbGc?oc=5",
+          "source": "Qazinform",
+          "published": "Fri, 18 Dec 2026 00:22:30 GMT"
+        },
+        {
+          "title": "IISc Develops Brain-Inspired AI Technology for Offline Smartphones - The Hans India",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR0pzQmhvZnlCRXg1SlQ0WGFIZ1ZodEpaTFNXcUkzQ3BGaE9pRlNwYm5QTmlhWjV2b0lwUFNSSHBqeTJSQzhSLVFfUmMzOEoySWQ4TlhHYUVsNkN3WkVCR1dyZVROUENzWkZvdDJKbUdxUUFGLXYxVmxRYU5Sdjl0VG5GWWdXYlpsMjlFdklxNVF3SGtrWG9rYmh2bENFcFphUEozdUNVZXhrN29rN1E4Y9IBtgFBVV95cUxNSm96WmpEU0Rmd2FycE9kTmdpVF9BbkNaSDFwNDBNV1U1WG5RNXBJMGtQZU5SVURReXJzLUxDdlpPbC1LX1pvYV8wUkVqRms1SE5uR19hd2FkMHhxcksyUFRyWktmUHdXMDNPbHpQbElvbkNMZlVJMEluWksyVEVKck1pdWRTZmRJZ2l1Q3otWmhZZW82RkdyLV9YX2tSS0RURnFPYlo1aGlfX2NnN0t5VHc1OUtydw?oc=5",
+          "source": "The Hans India",
+          "published": "Fri, 18 Dec 2026 04:44:26 GMT"
+        },
+        {
           "title": "Super Intelligence - NASA (.gov)",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LNDdCUDJLUjJFbjJuNXNwbWgyMjFJRkg0a2MzR25XNFBWb1U2WUh6QWRNMXRWd1JqXy1RVzhhSTVIVlNCOWhCSGVzdFVOcUw1bnc?oc=5",
           "source": "NASA (.gov)",
-          "published": "Wed, 16 Dec 2026 19:08:17 GMT"
+          "published": "Wed, 16 Dec 2026 22:59:00 GMT"
         },
         {
-          "title": "Kookmin University transfers AI technology to startup ConnectLab - The Korea Times",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSWtFM0FVSFZEdm5uQUw5QWRVM0s0VVowV2ZKYzV0bVdsZndEVjYzWTl3RXU5VGFETUpCX3Vic0t4Z0xsb1JQOWQ5a1BTVW9RUG42MmpDWlFTc19iWmdVZ0psQS1kbGJGWDdITFU1UnhhV19UV2UtQlJXSkZGOFd2ekV6VEp1VDh6d3hoSmFyU1dnQ2pWRDJlSUdoMjV2d3pUOENzZHpZYk1fU2hlb2R5ZTBOUEE0bXcyNmd6UndkUUo4Q2ZEbFHSAcYBQVVfeXFMUElrRTNBVUhWRHZubkFMOUFkVTNLNFVaMFdmSmM1dG1XbGZ3RFY2M1k5d0V1OVRhRE1KQl91YnNLeGdMbG9SUDlkOWtQU1VvUVBuNjJqQ1pRU3NfYlpnVWdKbEEtZGxiRlg3SExVNVJ4YVdfVFdlLUJSV0pGRjhXdnpFelRKdVQ4end4aEphclNXZ0NqVkQyZUlHaDI1dnd6VDhDc2R6WWJNX1NoZW9keWUwTlBBNG13MjZnelJ3ZFFKOENmRGxR?oc=5",
-          "source": "The Korea Times",
-          "published": "Thu, 17 Dec 2026 04:23:02 GMT"
+          "title": "Université du Luxembourg Luxembourg Funds Data, AI, Quantum Innovation Projects—Ten Selected - Quantum Zeitgeist",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBaFBTN3pzX1YxRnRRalk3aFZSbGJZbUlZcUotMzc0XzdHaHFMbDk5RGw1bDcydVk3dGZXdlBRWGJDT1QxRjhUNl9NcFVJbXZtYXh6ZW5pbEFxejgwcWwzaHotNGFheXNLbEIxbURRMURnR2JBZUE?oc=5",
+          "source": "Quantum Zeitgeist",
+          "published": "Thu, 17 Dec 2026 12:23:45 GMT"
         },
         {
-          "title": "Karnataka, Maryland sign pact to boost cooperation in quantum technology, AI - Moneycontrol.com",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPalBpbXlyTEJ1cnlpdEpoSnNSS0lVVXVyd21jakk3Y1VRRGRlbWMzRTg0WjhkT1NUc1dFZEx2RzFjQ3VYS2g2dXRHMkdyYk1GTDRBRnVCX1ZiRXc3aDBza0h3NUNSUDYyOGRwb1JDdEdUYWxpZWh1elVhY3FGSTF2dWNaSTlEX2JOWDlpMzVvdFZGa2taVThnSkdpc1FtQ0pxeWI0WktKTVQzOUNVT3FNZlZQZWVNRHNFQkl6QUdEZ0o4eE5VTjlSVHFIUdIB0AFBVV95cUxPS2x4Ty14VnBqYXFVUGZjVU9fWDRnOGhDMUZsSnJOOVVCeS1PVzk3UDVnb3M5U3hCSk92SnZqYS0zMnhRNG1aaHo3cTFtWUVld085RlhsSWkzN29ORnpwWkdwVXJQX3BaeVNjWG4tMmQyWHRPQXUwNUEzYVM1azZiNnFaRVB3Z0hhZXFKTHFrcEtqSFg1RS1jbFpEelpnSHhsandFYWVuY0JJV1djQU56NVBIR05uSVVyMmVsZzZxbzF3VmFkR1psbjc2OHVONERG?oc=5",
-          "source": "Moneycontrol.com",
-          "published": "Wed, 16 Dec 2026 16:00:32 GMT"
-        },
-        {
-          "title": "University Of Delhi To Organise Two-Day National Conference On AI, Energy And Law; Invites Research... - Live Law",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa2w5WUdFUXM5OVQxU2dGeHJTN05XRFdXLTZpc3RWc0JydVByUTd4SEpQcG1LVUVKYURoSDRKRzdJOEpLSlk0Sjg1amRkakt0a2RBVkpBODE3ZklZZERGRm51TlliUl9HVzdHSFNrdkpwUEpvOXlDc3A4MGJJUHhfUGZqcGhFOXppNGQ3U1VzcVlTbEt6Y0xlRDRiYWJIMTYwb2NOdWc5cVlrVUc5UFh6OHE2aExxM3c4ZDlnN1VOODdfYUFJT2NyUWFiTXZRV0R4U2x6TklLQ2VkdHNKUkNxVkVrSGZZaDdE0gHuAUFVX3lxTFBrWGtOYUhUVFZLWUtVVFg0VVVMeTBLQks2SHJoUHJFdDAwMk02U3BSSnQwOFZJc2tMYjAzZ3FuUHA5Z0hLTFJkSlg1R3JTbXF0am9TNDNhUEtPQU40S1BtamdKMlpZN0hVTFdmLVI1ak16bmw4NXdaTFhsQXVRbU9QSmRlMVp0NXlzTHB4b0NScTRUTTctaXAzckFqRGtkV0NseFNMS0oxRTRSd3hXdWNRUWZiMkZmVnUzcnJZWnozV3dWeEdjVk1zSWRiUTVkNllYVHlLbE5Tdi1jRFE1RlRXUnluQ1FuVU1XQ3VmU2c?oc=5",
-          "source": "Live Law",
-          "published": "Tue, 15 Dec 2026 10:06:06 GMT"
-        },
-        {
-          "title": "SafeAI to Commercialize SafeSearch Intelligent Video Search and Tracking Solution - 매일경제",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9rV3kzQnRza2VUeTEzMExNVlFWemo4Rkpqdm02bnBMWTNxV2Vzajhsdk5HRzVQX21VZUZIWDBmY3UwQmVpdDVEOEI3VWV4WVc3a1RJ?oc=5",
-          "source": "매일경제",
-          "published": "Thu, 17 Dec 2026 00:00:00 GMT"
+          "title": "Anthropic Releases a Trove of Hypotheses in Biology, Generated by A.I. - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUVPWGExa0ExTS1nbEhIWTNqUkgtZFUzaFV4NDcwMS11aFRwSkRWZEtPY21fRXVOY0thaU1JMjZJTTN3elJaNzFkSVgxT2JMZDZWWFIyem1RSGx6QzlxWTdZQ0RFR1hwUVhPNkNXckJDX0JQQkJ1dEZqSkhCT01qVkctUFhnQkk?oc=5",
+          "source": "The New York Times",
+          "published": "Thu, 17 Dec 2026 17:33:48 GMT"
         }
       ]
     },
@@ -111,34 +111,34 @@
       "sector": "Business & startups",
       "articles": [
         {
-          "title": "Small Business Loan Statistics And Trends - Forbes",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYWdObE1wcXVIS3lIcUJHNmgyMWUzdExIejZBeUNYTGxONlJVM0hGM0ZhdGtuUGZnZ09rbTllTTFiNXlaQ3hhVUxRaUpxMjl6ajRKMmdjcWpwZ1QxUjhCR1JRWVhVdDNUVUhycDFEZnVLRENBNk1zcjZOT2xxYWo0allESQ?oc=5",
-          "source": "Forbes",
-          "published": "Wed, 16 Dec 2026 16:05:00 GMT"
+          "title": "Deeptech investors flag gaps beyond funding - ET Entrepreneur",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdTktZVRDdXBYbXRQZzRaOHh2SHVQOVZPTWI3NFZkb0xzN3BqWlVaMUFTNzBYaWJ4WlFrSHR0bHdjel9wS3FsSWw2WF93cjk4NV85RWNTaWVKc2NZazcwcmZaUjNUQmI3MVZnOVlsckptano0QWlvMDRyWkZPc3NxaTFuMnJiLTV1Y1kzSlRVNVd1M2IyT053S04ydndfb2tpMU1NY3FXZFZ5c0VyUVA1UHJrc0FvOUXSAbwBQVVfeXFMUGZvdWU0SUZHdTh6dHR2YUdCTmdlcjZMSTR5LUNVenF5cWx6MnhFSy1iU0VpRl9MQVJLTl91bkUwMnBkb0MyY0dCTE51b3V0Mm1BV0R0aEM3Ry15VnRDbDVEVlhVUm81NnZjSGR6Ym0ySGk4aENQTmgxZjM3TmZhUkxBaXpOREIxcmtrNUJyOHV0VWE5V1hOQXhHWUVVN2ZlMkJWMU5kMUh0RnFabURfSU1qVHJpZnE4MWQ1cTk?oc=5",
+          "source": "ET Entrepreneur",
+          "published": "Thu, 17 Dec 2026 10:50:38 GMT"
         },
         {
-          "title": "Kenya’s startup funding collapsed as Fuliza lending nearly doubled - Innovation Village",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbndCekFRNGJnakVIcHljM3NfYy1ldEpsMlRvVXlnWDFIb3N2RXdhTnZaRENmZjZSTWJudk0zVHQtR2hXYmFXbDVTWkU5Mkt0S05wTHN3MXFiTkEyblVvSUlEUmh3Z0xqUnZpMU1wdnp3MTlBdGdZSC1wRFg1TlhCUDc4SGhjZ1NxVWRTQnI0aFBTZVFPM3hRcm53bHpFdw?oc=5",
-          "source": "Innovation Village",
-          "published": "Thu, 17 Dec 2026 06:03:56 GMT"
+          "title": "Viet Nam-Japan Innovation Hub officially launched - United Nations Development Programme",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVU03Y3VQM05YNjNwZF9XMDMzQUZBOWJFWWZEVFZUWTdwR3RtQUdONkNRSFM0TnZUYlcyZXVkaTNpV0ZLaFZBZ2FZdW1sMTg4SlJuRFdTU01Id0ctSmUtX1htVWxWUUl5enNEaEVxYzhWdlAxLTNhMGhlZjZDZlpFSEpEN1pkM1lRcmZrdHdZbEpIMHdlSnNSNg?oc=5",
+          "source": "United Nations Development Programme",
+          "published": "Thu, 17 Dec 2026 10:34:57 GMT"
         },
         {
-          "title": "PM Modi unveils 10-point G20 agenda on AI, clean energy and Global South growth - ET Enterprise AI",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbHRERURObGZmcU1rQzVBM2M0TE9ZenotbXl2TXh0UzFZVjNELVN4UWpJc3NCa3B4eEVIRUdBOWNzSkdTWk8tSmxOWDlmWkZuUGdPMHM5NEVvUWR4UzJrOHFHM2s0RzJEUTRsdTZTdEdNNW83SmQtRm5hc01EZ3pIZzcycjZEa3d4TFRZMF9YRUxHVGZ1eks0UTZIR1dLWGxjNGtobHE2bnNpLVpBSkYzZjVfQm5TY1JCZlNwUmdMT2F2X2h2TFNPOVF2NHNlMG9td0Qxczc3YnBVaEwxSEZ5ZlBzM0NVTjjSAewBQVVfeXFMTUJRVkhJalNMTlpDNWUyd1ppSzhVXzJObnB4VGp1ZUMxcnV1Q3BGVk1IU1B2cEpzMEdYSHRWdmNNTnFHOHlnMUNmbl9tUjdodkN0dGt3OUxxcTF2dEItQzBtbUNiMkRyQnRWY2I2cFNtRUUxSkV4cUJkaVJBcjdHTU5QZ2RKYmxQM0Y1V3NyZEFUUWFTaHE1M2Q2SlNzTUtxejlDQ0ZhTmt4bUlBenA0ZnczR0ViZkJrYmFNN1p1dnYyRXlFSm01dko5bHBkWldBcjBoMzVfN0VYOWtDdWcyT0RyRG5NVHAtZkYwYjE?oc=5",
-          "source": "ET Enterprise AI",
-          "published": "Wed, 16 Dec 2026 05:56:55 GMT"
+          "title": "Lithuania bets €130 million on AI factory to accelerate its national tech ecosystem - EU-Startups",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdFZ3T1VuOHJNOEo1b0d5dXM1Z0piU3lJNU1VX1ZIYkdUSDROcVZ4cEFaS0pCanFLZkx0R2tMcVRCeGgzNThDTXEzZnVsNmZOR2Jxb0dhOElFaE82RjR6ZFNlaEpVbGFNZm9XcjE5Si1wMEJNT0ZsNG4yTU5QSnhMUXFlRW9SYzB4QndKX0pvWEI4RmlYS09HekJOSTB3NUVfUzJQUFFhcEs2aUhHOWJLY3I3bC1ucnQ1X194OA?oc=5",
+          "source": "EU-Startups",
+          "published": "Thu, 17 Dec 2026 15:30:44 GMT"
         },
         {
-          "title": "The Mindsets Behind 10 Innovative Startups Transforming India in 2026 - SiliconIndia",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVWMzeTRDYVpCNUs3SFVDWW1HUlotbXp4b19RSnA1U3N3SzVNb0FQSXgzVDA3RTdIV3pJcndtVDlBdWdoYmc0T1d3dlpReEZoSC1ldkpzeFBYOTAzY05EMkxIWXNRZWlTTWptZEtNY3hZX0pKdFFfQVNyaWU3amI0b09rcXJIclRHd0staHQwNmtFb2lva0lwVVo4bUFrcW1NSXM5YVdtQmdUcUIwM2xpUmh1UHBZTTZvQjlfR2tHS0QtaG9URFk2Z2Rn?oc=5",
-          "source": "SiliconIndia",
-          "published": "Tue, 15 Dec 2026 13:35:55 GMT"
+          "title": "FONGIT Innovation Fund backs SkildMind, Kylys Aesthetics, Lightswing Solar, and Talixeon - Startupticker.ch",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPay1hdFFEcjFPUDF0YU9ZSVktWEdvSVJsLS16eTlYZzdDUnVlQlF0NzBXQklyekkycnpXd1poM3lsbEFkSi0xcUFlRFZxLUc2N0dGRVV4Y2dySUc0WjhOTm5TdzNJY0pQNkRrek9ibTIwOEVFcTVfSkNiZENhRkJZOGlRcHVqMjJKc2ZHWkFxemFKY0pHSUFtanlRWlNYaXNtR21jbUttSDh2c0EwZWs1LWNzZm96SkxyN2FjMFRZaw?oc=5",
+          "source": "Startupticker.ch",
+          "published": "Thu, 17 Dec 2026 17:32:45 GMT"
         },
         {
-          "title": "Hana Financial's ESG Fund Backs 63 Startups With 10.45 Billion Won - 파이낸셜뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA2M1JPZTFJeFlpSndCeG80MzBoUDU4Ql9qM0hTb0o4WDZIcTRUb0hkSnJ5T0xXLUFDOXJFQ3JKWFpuLWJ1bE1rQWpfTUg5a2MwdEVuMUJLOUo?oc=5",
-          "source": "파이낸셜뉴스",
-          "published": "Thu, 17 Dec 2026 00:43:24 GMT"
+          "title": "Vietnam-Japan Innovation Hub launches AI and UAV laboratories - Vietnam Investment Review - VIR",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZGo1WldQdkQ3SWk2YUpMdklCc2VLOWpTYkQ5R29EaVV4dUZsLS1MM2pPQkNENlRpMTFYVVliVmdiR1M1VHVTcUFhV0hzSFI0TVlrSWFsa3VDVmx3ZWhjcFRDZk5oZ2Y5ZWkyTmY0eDM1WHlwbUUxd1FnSzVHak9iUEtld1Z4SnEzVUxZQ1FBMDhzWDRYbWxV?oc=5",
+          "source": "Vietnam Investment Review - VIR",
+          "published": "Thu, 17 Dec 2026 10:54:48 GMT"
         }
       ]
     },
@@ -152,137 +152,137 @@
           "published": "Wed, 16 Dec 2026 15:27:46 GMT"
         },
         {
+          "title": "India-EU FTA: What does historic trade deal mean for India’s MSMEs? - SME Futures",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aeEdLc084eWlJQWROWFRaNmsyTE5ZVWJKZUxXZUZlM3FucHVDdDEySE44OTRWZWNiRDdZaXJoX2w0NHFfcnNVMTFsWDVrdG1Hcm14d0Q3eWNtQU9Bb1h2Sy1B?oc=5",
+          "source": "SME Futures",
+          "published": "Fri, 18 Dec 2026 05:09:18 GMT"
+        },
+        {
           "title": "Small and Medium Enterprises Growth Fund - Press Information Bureau",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBiaXJyZWxMYlVfSmFkMmM0aVMzWE1vN09qTm4zdDVYNEx6WWxLMHBrUGZVRFljZjFtMTNfR3pfSVQ2Qm9KRjkxX3Fwd01kRFlkXzFWZHViZFNjQjc4b0pBQm5lMjQxRHdYX0ZHWjF4c0o5OUJHamVF?oc=5",
           "source": "Press Information Bureau",
           "published": "Wed, 16 Dec 2026 17:27:32 GMT"
         },
         {
-          "title": "India-EU FTA may boost exports by $75 billion, generate 20 lakh jobs in five years: CTI - Revoi.in",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQUFZejZTa3oxZ1F2enpCczZ5emhoUEJrc2E0R29GZkRpQWZRa0wwWDRDcWgxSkdTeGtHcUJ0aWVjNzNhSjM2TlE3U2lpZUlpenpHeEhLZVBRYVR3X25uV1VWMVVhVXFYd1Y5UVlBQS15OVo4VTZXXzBFWERBYWUxbUh2ekV3TnZFS0QwVVRBWVRsMHpuTU1tenZaU242YUUzb2Utd1JELWFlcWlHV1RB?oc=5",
-          "source": "Revoi.in",
-          "published": "Thu, 17 Dec 2026 04:53:14 GMT"
+          "title": "India-EU FTA to Lower Production Costs, Attract Manufacturing Investment for MSMEs: CII - KNN India",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYlVPY3psLWl0bnplWFVFdjBNdGlubi1TMDV2TXJYekJIYWlHWnprWlJKb1lPTy1XR2hsNnl3ZWhiTFlZZ0RqTDhMV1RRQ3V4TmVnUk94UTBFMFVZOHNLYk5obGJrMDR2aU5qV21ubXhyX0pfNHM4T0RuYXVET3M4OUxHLWkxUlRSUEJQRDRjUDFzUWhvVWhQdUpoNThsSFltU0YyNXVKT0U5RWpUb1NNd3o3bzJEWUttdDN4Y2toMnRNeEV5SXVIWDZhRjc?oc=5",
+          "source": "KNN India",
+          "published": "Thu, 17 Dec 2026 11:01:37 GMT"
         },
         {
-          "title": "India-EU FTA to eliminate engineering export duties, boost MSME competitiveness: Industry - ANI News",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmRNSmRMcjI4TEYzZDh6Q1ZuUC14VmFYMzVPZUZEZkpHOHYyZFBUaW9DYXFjQnhmc3A2b05GcTBlQzg2REwxU1VRYUxuWEh5N3VCR3Jqb096NUN4a3pGLTdwM3J1T1BUWGJLNENZZUNvcWVobjg3eW5ZOHZadGhpc2NzeWl5WXI3aTJrYlkwSDcxTnhsT2ZFVHNLYjJWV2J1U2lSQms3Y0FGeGw4RG1iYlFFLTBFMDI2VEVnLThmN2txb3hZUWJYMnNwUXQ0RVoya3FrbmVn?oc=5",
-          "source": "ANI News",
-          "published": "Wed, 16 Dec 2026 19:31:00 GMT"
-        },
-        {
-          "title": "India entering new wave of South Korean manufacturing investment: Dr. Kyunghoon Kim, KIEP - ET Manufacturing",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeUw4TU9rci1RUXU1ckwyT2VLMkNXTi1kUFhKTkFEaHJGcUZoT2ZHUHp4bWEtdWRybHVCdmZueFQtOTBneUZNVnhpaEdMZmluck5NWkNZZTFxdW5yaHZtT2R2RzVGMWxTdURJR3dTRHduMTZlUVEzVlk3YTh0bGt6eVYydHZCVlZaNzhzUEFaaXlLUWREOUE1dHZqUWhJZWRyYm12d0tFNUVaNk96TnZjRUlrYmZaRkNBRHdGamdpaWdJN0g5a0k5R3dVTzNPQzZKWkF6OTFWaHZmc0NEQ1hDWFNFUlZmVzJIU3BSbkx0U04yMG_SAfgBQVVfeXFMTVA4c29SOTNnaVJsbm9xc2NzZWNJYVN2dHZ4Q1BiOVlnMGI1SDdFSml2cmR4c1pycWZ0TE00ejdSS2VIVmdCWUNjcEx6dlNlYXN4V0RKMHExTXF6S0FMclNXWG8ydlZFMDJZdXB4anZZMkpDRTRCU3VIenNBNFZ0ZWU3NFdhbzRObEtYRUkyMHJUd1BQNkRWOE9SeUg5Z1Z4X29kVDUtQzRJT2ZidTR4VzlPRHZNU0NVcGxhWndZUXpnMUljcld5X20wTlFOQjdwZk13RVA5bU9waUNpNlRwU19rT1VCMFRweXloMWcyX2pqRjZhblZWZ3o?oc=5",
-          "source": "ET Manufacturing",
-          "published": "Tue, 15 Dec 2026 17:35:46 GMT"
+          "title": "India-EU FTA may boost exports by $75 billion, generate 20 lakh jobs in five years: CTI - DD News",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdEZTQ1Y1dEpQaC02cmdWeTFGOUlZa2ZMNjlPU3lqdF9hQ0VwZEZieE1iVExhbFJ1WVkxWU9xVlVnb0p2UmtMSXdEUl83TGlGQ2M3Q19fWFh2RHpCczhtbU1XMVhqRDVDR0hiRjMxeVJpZGpkSmh2WVcwWlJWOUFOTjRsY0dPZTJheUswY1VPSkxQTTVrQ2E4ZDA5OV9VbnZzMkhETVdRbmE5RW1uSDUw?oc=5",
+          "source": "DD News",
+          "published": "Thu, 17 Dec 2026 04:41:18 GMT"
         }
       ]
     },
     {
       "sector": "Consumer trends & personal finance",
-      "articles": []
+      "articles": [
+        {
+          "title": "AI-driven stock market boom powers consumer spending amid stubborn inflation - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYVV1LUhVdGFUbkFXMzBFVmFNYjNSV21qRzJ1VVVDUW5LQkNRaVlZRlNMYzJjWHRJb05ERzZ5ekttbkFfTUxKNTBiZkNZTmdIdTZmaHROSGRaXzBMd0FKY2RUN00wall0VVVyakhidFJvMldrQ2xZY3BaM04xYlVzQ2Vn?oc=5",
+          "source": "Yahoo Finance UK",
+          "published": "Wed, 16 Dec 2026 11:16:22 GMT"
+        },
+        {
+          "title": "Rising inflation, higher EMIs: 3 numbers that reveal how Indian households are spending money and borrowing in 2026 - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOM18tX1Zsck12VzJQWERWbkE2blVsX1JSTVU4OFZRX29sUTRLTzFBVnlGYTNRc0NNcU1oc1hxbEVmOEZkVGRxazBYVGNiWHJGLVJ0WTNzVWt5dHk2UlJ3Rjg0WTRFQXNXRHVTbUV1UTZrRUJDYW90UVdiaDMwakpJaUdlVmEzQ0pFbE9jSWp4blhTMjlhanI3QVh5ZHNqeTFsY2tYYmRFZmt4cnJZX2tCRl9sSkloaWdwYUFEM1RFWk5hWHlHOWVILWdtdzR2N1AzS054RThRMGdUMk5GTDM5bjJ0YjhGOGstd25FczljcEJ2U0ptdG84V184bXE0UGJtTWNDWkNKVk1Zc1FoR0HSAZMCQVVfeXFMUGxPWjJJRV8xcDFsLThrUzlkY1gwNERKbWpIMVByQXR6cUNKRm9zOG0wQWcwLUcxOUQ3enJnUVZVRzB4YWdSaUJySWVHeU1mWVJNbGg0aWFMNS1GV1JmMnltQjA4dHh6dk8ydktRMDZuNnRsalY5N19mbERQTEhSeFoydDRIY2pucFlPeENfMGtvZXNXWHZjR2ltM3RCZUVyQTlYRU1rZjMzM2pxZElaTzN4Y2tiN25pU2hPbkZveXJQX1k1Y3oxUHM5VWNYNjRmeGZ5RXhzZThvUjhQSFU2WHk0QkR6VmtCZURkWjdQLTRDUEZxNGtDeWdCWTdoeWdHWnQyaXB5WVk1eHltVGlpc3o3NnM?oc=5",
+          "source": "Livemint",
+          "published": "Thu, 17 Dec 2026 08:13:35 GMT"
+        },
+        {
+          "title": "Bank Holds Rate At 4% But Says Increase Could Happen ‘As Soon As February’ - Forbes",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa1EwdkZDcWpXMC1ReE9QSngzeXdHdG1uN2dUUjB2b1gyMkx4MHF2NF9UZDN3ZEVJM1ZjWldVNDRHLXFBeGlIOW1ILTJFVF80Q2lnTURLSGgyNjJ3Z0dsWE40cEs2WHE1UmcxZVlNaTItTGx4TnE4Sk1HblR5TXFjQlAwNXdZdTBFckpYaA?oc=5",
+          "source": "Forbes",
+          "published": "Thu, 17 Dec 2026 17:39:00 GMT"
+        },
+        {
+          "title": "What Worries Thailand? December 2026 - Ipsos",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuWGVoTjY2QjNaQkx3ejZnb2g4RXN6aVFKTWpfcTFETXZjSVEzQjVZd0lTWjh0bVlPd243eE5Wb0hqUC1CckJVZC1CVG9PZTdKREktY3VfalhrWW4tNGVUenFpbDViVE5TN2ZKd2pfdnY?oc=5",
+          "source": "Ipsos",
+          "published": "Thu, 17 Dec 2026 02:20:43 GMT"
+        },
+        {
+          "title": "AI data centre boom poses financial stability risks, could trigger sharp market correction: US Fed's Michelle Bowman - ANI News",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZ0JVR2xfWEt4LXVldm5ySUU5THpBRm10el90YkZ1ZUdScC1NR2NfOVZXc1BjU0JzaF9qMFVnNlZTRXRhVjNwN243RUNBUjFDaWxmZ1JEd3VPYUVONktnejYzNWRRNERKMDd4RENVMHlkSUh6S3FvQ1ZnaHRTa1JYTVVyb0JlMmRmZzNNOG9kVmtmbkhKY0ZZVDVBRXJDRVFxVnBaZVhhQUJSSHVPUXgyR1RnNlNiazBzdXU3TzdiQlBpLXpLVlZnMERPbjhEbkRQSEJfWTFIb2Vzd1M0R0QtVVNhUjM0RG0yZmhsVXpyM2dETF9EWFQ4QQ?oc=5",
+          "source": "ANI News",
+          "published": "Thu, 17 Dec 2026 03:49:00 GMT"
+        }
+      ]
     },
     {
       "sector": "Healthcare & biotechnology",
       "articles": [
         {
-          "title": "OHIO research fuels biotech innovation and new possibilities for metabolic health - Ohio University",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcVV6QW01TnJRUkprelA4Z216WUlxR0hrY2Zfb2l5Z2JzRjd4SzhJd3hEOWRJd3B6YlE1ZkxlanNSMXJPcGxlZ3ZmN2JBMTc2SGtyT3FCbF9aZVcxRGVidDNyOUNRUlBoYm50blpTLXV0aTh3YVV5MUNVQkd6VERfQkxFV2dpM2lhZUtUWHN0c3Rtel9NSjdiS0FHZ3RWeTV3TklGNmlyUGxRVlU?oc=5",
-          "source": "Ohio University",
-          "published": "Wed, 16 Dec 2026 21:37:05 GMT"
+          "title": "Europe’s biotech ambitions face a technology neutrality test - Decode39",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUDRGdzhGZXhxa2FHc242SzlDLUJ5YW1DZXd5NlBvSnN4by00NERFOHdDUnlsdUg1eXBXeG5HbnF0R1E1X1V1ZTdLaU1uRHdDRW51UW5GYjE2WV9jdTR0czBrSzN2SXRaSlA0ZC1WU2JZM1FxdEtwMGtoWmJQLXRIRg?oc=5",
+          "source": "Decode39",
+          "published": "Thu, 17 Dec 2026 17:38:45 GMT"
         },
         {
-          "title": "Saudi Arabia eyeing greater role in global drug development, says expert - TradeArabia",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZkFDUHRGR1d4VFBOM0tMZjRCVWVfTkxxb2pDb3ZQd1MtUUZVOS10WE41RXA3RXYtWVp1dUtXdk5lMEl4RUQ1dHVaakotTktYMkNLQWN6SndIUnRmNXBwckZoWHZoMUZWdHczNEtvYWpOYzNsRlBjR1U1aS1JaU5vSmF0Tkp5VVBUTFlMUUticHp0RE5vdVZqclZQcXNBT243NldYRXdWSWkwd1RwYjlDMQ?oc=5",
-          "source": "TradeArabia",
-          "published": "Wed, 16 Dec 2026 12:27:46 GMT"
+          "title": "Mexico Performs First CAR-T Cell Therapy in the Public Sector - Mexico Business News",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbTgtNzh3MHhvbS1xaFNJc3AyZHBxS21sMjRKNjRyamRpNGVGSmt2Y1dMTy1FZG1GU3g1WjBRSEZVR2NQYktZWVZIM2k3b2JDRTJBVm8xWjBkTnA0eFlhaVBfNWdmQWZ2cm5mQkU3YTgxX3l1MnR2Smp4eUNMYlU4ejZNT1hsdl9kMXNnVjZ1VjZ0Mzh2aGlVU1hn?oc=5",
+          "source": "Mexico Business News",
+          "published": "Thu, 17 Dec 2026 16:03:17 GMT"
         },
         {
-          "title": "Saudi NIH Pandemics, Biotechnology Research Grant Reaches 121 Supported or Nominated Projects After Second Phase - وكالة الأنباء السعودية",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBiU3RjcUVsTFFXRkNuSWttaEtOYlFzM0VaZ0htM3BRSjV2WmVMS2RpR09GUi1aRmU2V1VIcTVaREZkUmllOVA3WlJ3?oc=5",
-          "source": "وكالة الأنباء السعودية",
-          "published": "Wed, 16 Dec 2026 19:03:43 GMT"
+          "title": "Panjab Universityto host North India’s biggest medical industry expo in February - The Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ3FiakNCMS1EOVpEekg4S0RWa0g0ZmdWX1o5aTM1SFdrT0RrUHQ2OFVITUFEVGduWU5HdGdlcXJQRHdMTV9SeWZ2Zy1rYUJFZDFpR2RzN3hsX1ljN2M5X1l4eEFiN1FoNFJVMTVxNkZNMVRwRE5kdUZMQkhYNWNHR0pwVEd2c01GdER5Q3N6NFdLcHBYWGlHUXRocEttN2E2WWtBZFRQQ0w3cE1Sak9JN2lhcXBBQ3lfYUl4SUtuQl9yUGPSAccBQVVfeXFMT3NpV0dNaGtYbmQzV1RrTmFnM0t6SHRkci1xbUxEeTR0SV9rdXg3aXB4ZGlVVnNqLUZmQzBvV2lHT21sX0M4T2F6clZYcUxrSHQ0Sk01WXZDNDVVaEF3NUhTT0l0cnJPYTJfa3J3Uzh2bXZhMGtxcWdqV0UyVUUtOWNiaUZZTTYxYjNKQkFjMHo3cVhEeFBtMXlSS2hRWVpXRmxxUC1Md0ZNQlhBNHVHRlA1WmdkNmx1Rzg0MkVQa01peU9GeEJIdw?oc=5",
+          "source": "The Tribune",
+          "published": "Thu, 17 Dec 2026 20:24:00 GMT"
         },
         {
-          "title": "Azitra, Inc. to Present at Biotech Showcase Alongside the J.P. Morgan Annual Healthcare Conference - PR Newswire",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS3VUdjAzYXVGYkhsS0l1Y3lRelVFTFNubk1wOU9QZlhhVThZalM4NVA0QVdMeGJCbGw4Q3F3TW93ODEzUW51QnRDQnFOOS1KVjJFTmRnZml0UVdOdFNoRXc0MXQtWGxLYTZidUktRkc3bDRyUXFlUmstcTQ1MzVPYUxaNnkzODhPMUtQajkzX1haLXNNaTFQR1hMdldibFB0UngwNGRDWTRobW4tNjNDRmZpVi1ISXhicnBTS2hpbTVFZWVwemNxMDlaT2xDSFk5NUpkNWRTYkdJR3gzbHcxNmtiQU4?oc=5",
-          "source": "PR Newswire",
-          "published": "Wed, 16 Dec 2026 13:02:00 GMT"
+          "title": "Kane Biotech presents revyve research at military health symposium - scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMjN6WjNVNmFkV2tncXJ6cnU5UnpHRjE4LXcwMjZtLU9SeDU5YThmVV9SV0lXX2RhV1lXWUhIeTQtQlFXN2pFOUVadktab0VvMVdLYXZNYVVFSmFLa1dqampQU0NMUnlpZDVMcERJTnFTWjFpMGRfNVBuYWVRQVNkNDl6YUxJS0ZZODZJODdPbVZmZjF2Qkg3UjlhWEM4YzhpdkdDcDYzejNSdkU4S2V4QVczT0U5R0tkT0JJYg?oc=5",
+          "source": "scanx.trade",
+          "published": "Wed, 16 Dec 2026 19:14:07 GMT"
         },
         {
-          "title": "Moerae Matrix - Experimental Fibrosis Drug Developer - yespress.io",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1rNURwcTJSTDh5c253bnRZRkx3eDUxX1BZTnBVc0hKVmhSYllnYktXZXBJcFJnd0VtdFRvOHN5VjRYX2tiMks1dQ?oc=5",
-          "source": "yespress.io",
-          "published": "Thu, 17 Dec 2026 00:45:02 GMT"
+          "title": "Protecting America's Biotech Future Without Sacrificing American Lives - Substack",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOXB0eXRteTJ6dWRPRk5nZHdheXgxRnR0NXdONlRIVm4zUkVSUGtGYlJnT0p2ZW50YTNHTDBDS2ZRRmc5ZUJMZTQ0ajBYRnhzTVQ2OFR1MmRvZGlwQjJyWmtKajYzR2Y5MHhmZ21aMUJsMGJNc0V1YXljV2NQZW5SYVczZw?oc=5",
+          "source": "Substack",
+          "published": "Fri, 18 Dec 2026 03:28:46 GMT"
         }
       ]
     },
     {
       "sector": "Energy & climate",
-      "articles": [
-        {
-          "title": "Beyond energy compensation: Building a just and more resilient energy transition in Moldova - United Nations Development Programme",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdG9wZ1hsVnBQMlVnQUg3akdUMUtPLU9pZm9oMUQyZWpBZXpjeHFBcjF1U2FzVTNJVXdZd05MazRoRk9NcEJEMnNXWkNtNVR1NG1IS2NqbE5HcXhrU214OGxGSGRWVWoyeHpOWGR3YkJiX0NnTkI3NHcwb2NvZkVTN0lEV0xWUzAyT1RCMkZZUl82RFBva1gtQTFwVnlTUC1HcFNiSTREZ01OOGw2VVk3RVkwcWdmaV9Eb2pF?oc=5",
-          "source": "United Nations Development Programme",
-          "published": "Wed, 16 Dec 2026 08:00:59 GMT"
-        },
-        {
-          "title": "China and Climate: The 2026 APEC Summit - Council on Foreign Relations",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IR2F6bkw2akozTHdtZnBOM3FmMG5YNGhaVDNyeGI0akRsdGNidEJpUkh6cE91T0tmMTd3YjNRbjRJdFRNSDBPVVhQZzJIcWN4dEtKekk2V1ZFUVJZSEhmSEg0U0hsWkliTF90bUM0SW0xWDRXaGc?oc=5",
-          "source": "Council on Foreign Relations",
-          "published": "Wed, 16 Dec 2026 15:39:03 GMT"
-        },
-        {
-          "title": "Preview 2027: Germany's government faces durability test as energy prices stay high - Clean Energy Wire",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORHpVQnQydjNCbnBWTVo5SUVWcWNuVy1TSkNmZHBFN1hxY3M1aXpNbGpVWVQ5amowMDBsTTZfZGhPS3I4NW9Mb2JxX1hQeTZqRENHdVlqUkZYQzNDV0ItdTNYNVdhLVRZZ1lCSXlWUjNucnQ2NE9ZSzFyc3d6YmJyX19zN3o3Z1RZbFJ4ZWpXaVNoLW5zV1dEQy1uYVpEWDRncTl4ZjhyeTlWQ1ZCWWM1cTNzb3pMMXNqU3Nr?oc=5",
-          "source": "Clean Energy Wire",
-          "published": "Wed, 16 Dec 2026 11:00:00 GMT"
-        },
-        {
-          "title": "Nidhi Sarin to lead Chicago University’s new India program - The American Bazaar",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdEFkWElaYmtyT2dMS2ZhRjJVZnM3STBRbEhJWFVOeDZPUDlEeW1iVWl5VE9qSExmT0YzNkJDdEJNNlpUN2EybDZXR1U5QUwtU2dZLXlHci1HZEFuYlloV0x5T3RNcmZSRUxVNlZjVGF1LTBCenZWbFNJcDBBZV9iRXdYS0tmYVJBOVk4R0ROMWloT1lnQXY3c01PTzdqZ1pRQVZHYUVmcUJDdDhVanc?oc=5",
-          "source": "The American Bazaar",
-          "published": "Wed, 16 Dec 2026 08:34:50 GMT"
-        },
-        {
-          "title": "Brazil rejects G20 declaration over exclusion of climate, energy priorities - Anadolu Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYTZJOWZwR1Y0SGpQTGpCNnMySGlRSFRoSDRSMS1rb1R6dTdDT2xOQURyMldmU05QWjZna3pFbDVuanc3dVlVcjZLY1cya0lmb005WUx3R3ZLSGFYY2EzeGlndkFHdndreXFoZ2lxRWViZ2pYbmVEczVBRHYxQ1I3dEgzWFBwbFM5MEtFTkplbzNZeTNhNzF0REs0MW5LY3hSU2JEQXQ4bDd4RXZaRGItV0Nn?oc=5",
-          "source": "Anadolu Ajansı",
-          "published": "Wed, 16 Dec 2026 07:27:03 GMT"
-        }
-      ]
+      "articles": []
     },
     {
       "sector": "Agriculture & food industry",
       "articles": [
         {
           "title": "The New Era of Indian Agriculture and Allied Sectors - Press Information Bureau",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RN051VXFUS2Vuc3RFNWh0MDRFSUpDZl9sLUtsSUpRX0FnaXVkdnkzMGhKRldzT0xpTEVoVUVRRFZfMXBOckttQmZKc0h4ejF2M1lyZWJTU0UyVURrZG05U3V1WGk?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wVkVHVnFyS3dfWWE3aHlYZE9LV1FQR05ZYVRnaHlKWFNLa0VVWHZTTU8tX0EzWV9pV3BBTXJFUFdjTEV6X3RTNnE0VTI4LU90YmpzbkVUampVR2J2SEJ6Zmd6QWJ3ZGpzaHllWEV3eE5pXzYyeHc?oc=5",
           "source": "Press Information Bureau",
-          "published": "Wed, 16 Dec 2026 21:03:17 GMT"
+          "published": "Wed, 16 Dec 2026 14:12:22 GMT"
         },
         {
-          "title": "Odisha Pushes Horticulture Exports as APEDA Plans Two Clusters in the State - Industry Odisha",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcW1tNGNvclFuVUJTNno3T013VTZaeHkxUmZpYzRBMnNKX2pvUm5vNWtZcGJzYnVTOWltXzBJSmZ3TVBnMkUydUlCUVdtR1VYOUhlU0E4bzAteFJjMG9GTmt4RVZQUU1la05SWFFPZzZTUWZtNzBKR2hiSll2NnlpLXItZ3BaX0E5QmNLY0tLQ19Sb1RlQXd4ZHJoY0pjN0pFQTFCQUtZT3lsNHZEYXRLRm1uUnpwdw?oc=5",
-          "source": "Industry Odisha",
-          "published": "Thu, 17 Dec 2026 05:00:05 GMT"
+          "title": "Tamil Nadu woman quit her IT career in the US to turn her father's unsold fruits into a food business; no - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNQXVFa2Q4NmQ3NXZJOVdUUld6bjVhWGlsVlEtRTR0RlVPVHdIUldnZkFNNVlGOXhrRUY5Vk5HTWs3VUhKeFJWOHB0VTNZemo0WVBtRTF3cTBwRHduNGhfTUhGY1RscTNPSkdlU2NsMXZla0J2YWtqM0JqeTRBVUlIaGhXcnBDWGd4SmJnd1NLODFiUEI1b1dFLUVqS0d4d3NiZnhfWV9sdDI5SHNaVU1lSjg5N2xRVUxjM0I2SEpndG5ScVlKdzNSY1ltb0xLUXY3NnVFaVB5Ml93R2pFZmR3dW55VlA4MHBlTmVNajNMZlpqdFgxWkFkMXo0Z3FoYXgtVm1nbWlnaFJpOXFqNFhaRzNuRDZpSTFDMW1KbHF3bS1GcFRZdGRfanFKdzJhRGpsYzNfMVFYV0tHN3p1WEg1T0ZvaEtLNHFhWDhOQzBEUjdqSTR4ZTJKVHRJSVBfeVpZRVFV0gHoAkFVX3lxTE1IZWU4X1BVMnNneC1EaFFkTHI5aXNISXBhcHQ1QkU3SnJkQXJ2NEVQNE52cGZuLXktRElNVERaa2U1OEFzTnowU2xtUzRkOVJvWk1iak9ndVdyaVN3WWdKRDNxMEZMQnJDZHhzWmFNMW9LSk93N25Rd1V2OG9TejZIWHNiN0RHYU5Ea2VPUkJyTFVLZzBTc0dudmtvTkdZbFNqZENJcExneFdIN2FPWFVJOTl0ckJIelhnSkJHNC1vVVpBV1BXd3ZBYncwX0F5VTNrLVZ2SGR0MGpaQk5jZTNMcXdTMUFvS0pWc21rWEgxZ2tWVVRDMFBDM3VySnFaYkM3T0lNalE2RGF1MUozb2JOR3BHRDNFekRpZUFycVpHUjZhTlktbkw1Z0NOS0ZIQVY1eWtvMnFvM2NwdzdoM2NnNHFIU2tURzZIeHFCZ25COEtDdnYxUDl0NFhNdHQ5ZDRTOHFFcDNreg?oc=5",
+          "source": "The Times of India",
+          "published": "Thu, 17 Dec 2026 18:30:00 GMT"
+        },
+        {
+          "title": "Beyti partners with Ministry of Agriculture to support dairy farmers - Food Business Middle East & Africa",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbk5uNVJacnJOWV9KcXlSM0puRVRCeEdONFczNjF6bG82dTlnWmwwRmNZZlBoNjVIUC11dk1XTmNPaXRscVM1YmVOTDBWcEcwSUFVZG83bW1zVVBnOVd1SklLY2JYYlhlbzhFSGNwWTc0ajVMZXNncnVFZktTSVN0LUdYMlp6ZmxhNGo0TTNBNUZnSnZMWXJkZTlhLWpxQXZTMktN?oc=5",
+          "source": "Food Business Middle East & Africa",
+          "published": "Thu, 17 Dec 2026 23:01:21 GMT"
         },
         {
           "title": "India-US trade deal: Why India has protected 26 agricultural product categories from tariff cuts - SME Futures",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMF9lbVU2MGpQSHg4ME9BS1VmX3RCR1FrS3VPNTdMS2NURW82a2JBUzY3VWY1bDVyMGNHMGpZdGl5OVVUZDVKSi1UeERvN1FSX1ROT0lITmZDS1FlVU81LUk2VDAzV1JZcTlrM0pqMTRrN0xBQmU0N3ZwV1JQdlZBOGNKdHYyRkRlM1lnTGFEa2tXQQ?oc=5",
           "source": "SME Futures",
-          "published": "Wed, 16 Dec 2026 11:36:14 GMT"
+          "published": "Thu, 17 Dec 2026 07:41:15 GMT"
         },
         {
-          "title": "Op-Ed | Cultivated Meat Will Not Transform the Food Industry Unless Farmers are Part of the Business Model - Food Tank",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPejB6ZUtvdmYyeVR3aGJxU2VOdlFXZWJKc0hMSFRsRGVERlFudy1fS01ZSkRCOUM2TFpiTGVDTlRXNGVVa2kyaHY1VTI4UWxKeFUxU3NZWFVTbWx1TnVFQ1hqMTVSSDRkbU1WcTlrSEM2N1VrU1dFajd6cW5jWk1JN19yd2JZWnpxbGtsU195UmpCQ21JTC1xXzVRV1dPZXJVN0xDVzJ0N1llaTNvSW9wTkJBWTFhbXFzS1NiRlY4N3hzcW1lbXZCSk53UHlhN1U5azVUT0NR?oc=5",
-          "source": "Food Tank",
-          "published": "Wed, 16 Dec 2026 11:00:45 GMT"
-        },
-        {
-          "title": "Women in Agriculture Find Inspiration and Connection at Niagara Falls Conference - Farms.com",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZkJHYThqbldlc01tVnFoWjAyTERPblN1TFR4bG5oZ21vTkgtVll0SXNnN0FUZUQ2aGpPVzdiTjEzMnlzQnVkbmxoUmlXMkJ4aXlHRmNMWVkyRkt3dlg0dGp2SFFLbFlxV1lIZGFIM0w1T0NoR085c01xcFZTQm44cHBrbUgzVFN6cWZQb1VmS0gtUmpkYTNhazMxUFUzNkxwOG5aMksxMnEzZGNEc3hLRHk1ODZnalVnTTdqZ1YwMkxtWWVIWFo1UnBlMlpnRUdkbDVtcmxncXhwU2R2MGxuZHp1dw?oc=5",
+          "title": "Canadian Agri-Food Companies Explore New Asian Markets - Farms.com",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX3plMTVUT0xMVjFHaWhXcTZpODIxSkdMWjRvb1pVekc5UE1LblNjWXBXRncyckItdmlKSm8yTUR2UllGWUsxS016MzBicDd4dFpSQnNQVExvR29aVnE4MXBUNnJRZlFhN2xQaTFhVDJqSmVCa3VMR2ZnbjdKeXp5TE1NejRyTlN5VGRtMXk2VDR6S2pwc2hEYVpvRkNkZmNodUZrbQ?oc=5",
           "source": "Farms.com",
-          "published": "Wed, 16 Dec 2026 23:14:46 GMT"
+          "published": "Thu, 17 Dec 2026 17:16:43 GMT"
         }
       ]
     }
